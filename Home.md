@@ -1,0 +1,1 @@
+Welcome to the danish datasets wiki. This is a registre of all the datasets we have found. At the moment it is not very organized, but we hope to categorize and document each resource, and ultimately create a module for automatically fetching the data in a reasonable format.

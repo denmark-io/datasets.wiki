@@ -14,8 +14,9 @@ DR
 API: http://www.dr.dk/mu-online/Help/1.2
 
 Kortforsyningen:
-login: http://kortforsyningen.dk/content/login, http://kortforsyningen.dk/indhold/login-https-og-ssl
+login: http://kortforsyningen.dk/content/login, http://kortforsyningen.dk/indhold/login-https-og-ssl  
 data: http://kortforsyningen.dk/indhold/om-download, http://kortforsyningen.dk/indhold/data
+API: http://kortforsyningen.dk/indhold/webtjenesteliste (login til downloads.kortforsyningen.dk kan bruges til automatisk at tilgå "øvrige" tjenester)
 
 Postdanmark:
 data: http://www.postdanmark.dk/da/Privat/Kundeservice/postnummerkort/Sider/postnummerkort.aspx

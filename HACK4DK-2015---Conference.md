@@ -2,33 +2,35 @@
 
 ***
 
-DR fotos, programmer
+## DR
+provides: fotos, programmer
 
-Post & tele museum , postal stamps, telephone network
+## Post & tele museum:
+provides: postal stamps, telephone network
 ppt-museum.dk
 
-Royal library
-Luftfoto af farme
+## Royal library
+provides: Luftfoto af farme
 kb.dk
 
-National Museum
-Fotos, Coins
+##National Museum
+provides: Fotos, Coins
 api.natmus.dk
 @Jwangdk
 
-Danish Film Institut
+##Danish Film Institut
 dfi.dk/opendata.apsx
 
-Kultur Styrerelsen
+##Kultur Styrerelsen
 Art
 bit.ly/1LXpPlu
 
-National Galari
+##National Galari
 solr.smk.dk:8080
 cspic.smk.dk
 
-DBC
+##DBC
 Udlån, søgning, bog-metadata
 
-politietsregisterblade.dk
+##politietsregisterblade.dk
 Copenhagen City Archive
